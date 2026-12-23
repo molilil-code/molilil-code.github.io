@@ -34,7 +34,6 @@ header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px s
 .portrait{grid-area:1/2;position:relative}
 .window{position:relative;aspect-ratio: .855;overflow:hidden;background:#ebdad4;border-radius:50% 50% 6px 6px/43% 43% 6px 6px}
 .window img{width:126%;height:auto;position:absolute;left:-9%;top:-32.5%;display:block}
-.sprig{position:absolute;bottom:-20px;right:-40px;width:42%;height:auto}
 .bio{position:relative}
 h1,h2{font-family:var(--serif);color:var(--ink);font-weight:450;letter-spacing:-.045em}
 h1{font-size:clamp(56px,5.6vw,76px);line-height:1.08;margin:11px 0 18px}
@@ -87,7 +86,6 @@ html[lang=zh-CN] .bar nav{font-size:15px}
 @media(max-width:1040px){
  .wrap{width:88%}.bio p{font-size:17px}#intro{column-gap:7%;padding-block:56px}
  .bar,.bar nav{gap:24px}
- .sprig{right:-28px}
  #news li{grid-template-columns:105px 1fr}
  article{grid-template-columns:29% minmax(0,1fr);column-gap:19px}
  .social{gap:18px}
@@ -119,7 +117,6 @@ html[lang=zh-CN] .bar nav{font-size:15px}
  .bar a.brand{font-size:22px}
  #intro{padding:33px 0 36px;grid-template-columns:1fr 30%;gap:21px 12px}
  .portrait{width:94%;justify-self:center}
- .sprig{right:-14%;bottom:-7%}
  .bio{display:contents}
  h1{grid-area:1/1;font-size:clamp(36px,8.9vw,52px);margin:8px 0 0}
  h1 small{display:block;margin:9px 0 0;font-size:20px}
